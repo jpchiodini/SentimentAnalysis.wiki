@@ -1,0 +1,3 @@
+Welcome to the SentimentAnalysis wiki!
+
+This will be a tool for performing sentiment analysis on financial articles...
